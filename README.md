@@ -12,13 +12,47 @@
 
 Torus QR Pro scans QR codes and barcodes with your camera or from photos, then shows you the real website a link goes to and warns you about lookalike, shortened, unencrypted and download links before anything opens. It also makes verified QR codes and barcodes, and it has no internet permission at all.
 
-- Scan QR codes and barcodes with the camera, or from photos and screenshots, including several codes in one image
-- See the real website a link goes to, with warnings for lookalike, shortened, unencrypted and download links, and an offline threat list of known phishing sites
-- Nothing opens by itself: every link needs your say-so, and risky ones need a second confirmation
-- Wi-Fi details, contacts, payment requests and login codes are hidden until you choose to reveal them
-- Create QR codes and barcodes for websites, Wi-Fi, contacts, email, phone numbers, locations and text, each checked by scanning it back before you save it as PNG, SVG, a printable PDF or a ZIP
-- Optional encrypted scan history, encrypted backups and fingerprint or screen-lock protection
-- No internet permission, no adverts, no tracking, no account
+### Scanning
+
+- **Camera or photo:** Rear or front camera with torch, zoom and tap to focus, or import a photo or screenshot.
+- **Every common format:** QR, Micro QR, Data Matrix, Aztec, PDF417, EAN, UPC, Code 128, Code 39, ITF and more.
+- **Several codes at once:** A photo with more than one code shows each one, highlighted, for you to pick.
+- **Batch mode:** Scan up to 500 codes in a row, search them and export them as a CSV file.
+
+### Link checking
+
+- **The real website:** The domain a link actually goes to is shown in large letters, along with the full address.
+- **Scam warnings:** Lookalike brand names, including ones spelled with numbers such as paypa1, shortened links, unencrypted links, numeric addresses and file downloads are all flagged.
+- **Offline threat list:** Nearly 400,000 known phishing websites are checked on your phone, with nothing sent anywhere.
+- **Tracking removed:** Campaign and tracking codes in a link can be stripped off before you open it.
+
+### Private by default
+
+- **Hidden details:** Wi-Fi passwords, contacts, payment requests and login setup codes are hidden until you reveal them.
+- **Nothing opens by itself:** Every link needs your confirmation, and high-risk ones need a second one.
+- **Private session:** Scan without anything being kept: no history, clipboard or exports.
+- **Clipboard clearing:** What you copy from the app is cleared again after a time you choose, where Android allows it.
+
+### Creating codes
+
+- **Many kinds:** Websites, Wi-Fi, contacts, email, phone numbers, locations, text and 13 barcode formats.
+- **Checked before saving:** Each code is read back on your phone to prove it scans correctly.
+- **Ready to print:** Save as a high-resolution PNG, SVG, a printable PDF sheet or a ZIP of up to 100 codes.
+- **Your colours:** Choose colours and error correction, with a contrast check so it still scans.
+
+### History and backups
+
+- **Encrypted history:** Off until you turn it on, then kept encrypted on your phone with a key held by Android.
+- **Fingerprint or screen lock:** Optionally protect the history, or the whole app, and have it lock itself.
+- **Encrypted backups:** Export your history protected by a passphrase and bring it back later.
+- **You choose how long:** Keep records for a day, a week, a month, a year or for ever.
+
+### Make it yours
+
+- **Themes:** Obsidian and teal, graphite and amber, midnight and silver, or light.
+- **One-handed scanner:** A smaller viewfinder with the buttons closer to your thumb.
+- **Comfort:** Reduced motion, sound or vibration on a scan, and large text support.
+- **Learn as you go:** A guide to QR scams and to the barcode formats is built in.
 
 ## Download the Torus QR Pro APK
 
