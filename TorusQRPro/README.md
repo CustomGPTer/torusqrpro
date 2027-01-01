@@ -1,4 +1,4 @@
-# Torus QR Pro 1.0.5
+# Torus QR Pro 1.0.6
 
 Copyright Jonathan Jackson. Privacy by design.
 
@@ -6,11 +6,11 @@ A local-first Kotlin Android application for scanning, inspecting and creating Q
 
 ## Build
 
-Install JDK 17 or 21, the Android SDK platform 35 and Android Build Tools 34.0.0 or later. Set `ANDROID_HOME` or configure the SDK in Android Studio. Use the supplied Gradle wrapper.
+Install JDK 17 or 21, the Android SDK platform 35 and Android Build Tools 34.0.0 or later. Set `ANDROID_HOME` or configure the SDK in Android Studio. Use the included Gradle wrapper.
 
-For a signed release, put the supplied `torusqrpro-release.jks` beside `settings.gradle.kts` and export `TORUS_STORE_PASSWORD` and `TORUS_KEY_PASSWORD` using the values in the private handover. Run `./gradlew assembleRelease`. The output is `app/build/outputs/apk/release/app-release.apk`.
+For a signed release, put your release key, `torusqrpro-release.jks`, beside `settings.gradle.kts` and export `TORUS_STORE_PASSWORD` and `TORUS_KEY_PASSWORD`. Run `./gradlew assembleRelease`. The output is `app/build/outputs/apk/release/app-release.apk`.
 
-Run `./gradlew testReleaseUnitTest lintRelease` for the supplied local tests and Android lint. `./gradlew :app:releaseLibraries` prints the exact resolved runtime modules.
+Run `./gradlew testReleaseUnitTest lintRelease` for the local tests and Android lint. `./gradlew :app:releaseLibraries` prints the exact resolved runtime modules.
 
 ## Design and data
 
